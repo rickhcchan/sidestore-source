@@ -110,16 +110,25 @@
           "version": "9.1.90",
           "buildVersion": "919002269",
           "minOSVersion": "15.0",
-          "date": "2026-10-11T14:58:19Z",
-          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.0.0-LG-2026-10-11-15-39-00/EeveeSpotify-9.1.90-ESR-7.0.0-LG.ipa",
-          "size": 137645227,
-          "sha256": "eb38481581839e3d22e1dd5900b837f4456ac2146ccaa1268449424d52beb38d",
-          "localizedDescription": "EeveeSpotify 7.0.0-LG-2026-10-11-15-39-00\n\nspoti.pw 0.51.0 beta w eevee\n\nUpstream release: https://github.com/estrogencat/EeveeIPA/releases/tag/7.0.0-LG-2026-10-11-15-39-00"
+          "date": "2026-10-18T13:07:09Z",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.0.0-LG-2026-10-18-13-04-00/EeveeSpotify-9.1.90-ESR-7.0.0-LG.ipa",
+          "size": 137673955,
+          "sha256": "fb010d0d722adba7abb4c8b647a801d06c6bf5fede2308752c44f5d8a6649fd5",
+          "localizedDescription": "EeveeSpotify 7.0.0-LG-2026-10-18-13-04-00\n\nLiquid Glass version\n\n\nUpstream release: https://github.com/estrogencat/EeveeIPA/releases/tag/7.0.0-LG-2026-10-18-13-04-00"
         }
       ]
     }
   ],
   "news": [
+    {
+      "identifier": "eeveespotify-release-416456075-asset-653513890",
+      "title": "EeveeSpotify 7.0.0-LG-2026-10-18-13-04-00",
+      "caption": "Upstream release available. App 9.1.90 (build 919002269). If already installed with this version, a tweak-only update may require manual installation; see release notes.",
+      "date": "2026-10-18T13:07:09Z",
+      "url": "https://github.com/estrogencat/EeveeIPA/releases/tag/7.0.0-LG-2026-10-18-13-04-00",
+      "appID": "com.spotify.client",
+      "notify": true
+    },
     {
       "identifier": "ytkace-release-409928546-asset-631838531",
       "title": "YTKACE v1.1.3",
@@ -127,15 +136,6 @@
       "date": "2026-10-11T21:19:19Z",
       "url": "https://github.com/itzzace/ytkace/releases/tag/v1.1.3",
       "appID": "com.google.ios.youtube",
-      "notify": true
-    },
-    {
-      "identifier": "eeveespotify-release-409733427-asset-631018148",
-      "title": "EeveeSpotify 7.0.0-LG-2026-10-11-15-39-00",
-      "caption": "Upstream release available. App 9.1.90 (build 919002269). If already installed with this version, a tweak-only update may require manual installation; see release notes.",
-      "date": "2026-10-11T14:58:19Z",
-      "url": "https://github.com/estrogencat/EeveeIPA/releases/tag/7.0.0-LG-2026-10-11-15-39-00",
-      "appID": "com.spotify.client",
       "notify": true
     }
   ]
