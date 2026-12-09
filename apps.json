@@ -45,21 +45,21 @@
       "tintColor": "FF0033",
       "versions": [
         {
-          "version": "21.41.5",
-          "buildVersion": "21.41.5",
+          "version": "21.49.5",
+          "buildVersion": "21.49.5",
           "minOSVersion": "17.0",
-          "date": "2026-10-11T21:19:19Z",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.3/YTKACE_1.1.3_YouTube_21.41.5.ipa",
-          "size": 137158764,
-          "sha256": "78656bc7d405dd5d95511e043bb79614da9561eef8364ed95949b6a7b92e6a58",
-          "localizedDescription": "YTKACE v1.1.3\n\nby @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.41.5\n• Added Hide AI Channels, which hides videos from channels on the AiSList blocklist in your feed and search, with an option for the warnlist too\n• Swipe the SponsorBlock popup away to dismiss it\n\nFixed:\n• Shorts download button sometimes missing on the new Shorts UI\n• Auto-Skip and Play Shorts Once not working on the new Shorts UI\n• Pinch to fullscreen in Shorts freezing or starting the next Short\n• Loop button not looping when Local Queue is on\n• SponsorBlock popup not fading in\n• Chapter pill in the player sometimes not getting Liquid Glass\n\nYouTube 21.41.5 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.1.3_YouTube_21.41.5.ipa` for iOS 17 and newer\n• `YTKACE_1.1.3_YouTube_iOS16_21.33.6.ipa` for iOS 16\n\n\nUpstream release: https://github.com/itzzace/ytkace/releases/tag/v1.1.3"
+          "date": "2026-12-07T17:57:10Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
+          "size": 145153499,
+          "sha256": "4a4780ccd61bb62f857a43b4faf21b47854027b61026aea4ef52bd345c4b6453",
+          "localizedDescription": "YTKACE v1.2.1\n\nby @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.49.5\n• Downloads player now has a queue with shuffle, repeat and autoplay, and YouTube-style controls\n• Added Classic Font (turns off YouTube's new title font)\n• Added Remove Comment GIFs\n• Added YouTube Volume Boost gesture to boost the player's volume past 100%\n• Added PiP Only With Button\n• Added Remove Ask\n• Added Remove Lens\n• Ukrainian translation\n\nFixed:\n• Dynamic Island showing Now Playing while the app is open with Background Audio on\n• Menu icons and text not lining up\n• Profile picture not showing in the iPhone Duo tab bar\n• TV client downloads failing on newer YouTube players\n• Tab bar freezing after swiping out of a Short\n• Hidden Save button coming back when a Short is paused\n• Download spacing and Ask overlapping other buttons\n• Thanks not hiding and Ask not moving into ⋯\n• iPad fullscreen bar cutting off buttons\n• ⋯ rows in right-to-left languages\n• Missing Shorts and post markers\n• Shorts download button landing on Like and ⋯ moving down after switching tabs\n\nYouTube 21.49.5 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.1_YouTube_21.49.5.ipa` for iOS 17 and newer\n• `YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa` for iOS 16\n\n\nUpstream release: https://github.com/itzzace/ytkace/releases/tag/v1.2.1"
         }
       ]
     },
     {
       "name": "EeveeSpotify",
       "developerName": "jaydenjcpy, faroukbmiled, estrogencat and contributors",
-      "localizedDescription": "Spotify with EeveeSpotifyReincarnated, prebuilt by estrogencat. Regular Liquid Glass IPA for signing with SideStore; excludes the patched variant. Downloads go directly to the original upstream release. Tweak-only releases may need a manual installation even when the app version is unchanged; see this source's news and release notes.",
+      "localizedDescription": "Spotify with EeveeSpotifyReincarnated, prebuilt by estrogencat. Regular IPA for signing with SideStore; excludes the patched variant. Downloads go directly to the original upstream release. Tweak-only releases may need a manual installation even when the app version is unchanged; see this source's news and release notes.",
       "bundleIdentifier": "com.spotify.client",
       "iconURL": "https://raw.githubusercontent.com/SideloadLabs/EeveeSpotifyReincarnated/9a482a83af8d47e53e4746a17a7767599270d1d7/Assets/AppIcon/sources/EeveeCustom.png",
       "appPermissions": {
@@ -107,35 +107,35 @@
       "tintColor": "1DB954",
       "versions": [
         {
-          "version": "9.1.90",
-          "buildVersion": "919002269",
+          "version": "9.2.2",
+          "buildVersion": "920202587",
           "minOSVersion": "15.0",
-          "date": "2026-10-18T13:07:09Z",
-          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.0.0-LG-2026-10-18-13-04-00/EeveeSpotify-9.1.90-ESR-7.0.0-LG.ipa",
-          "size": 137673955,
-          "sha256": "fb010d0d722adba7abb4c8b647a801d06c6bf5fede2308752c44f5d8a6649fd5",
-          "localizedDescription": "EeveeSpotify 7.0.0-LG-2026-10-18-13-04-00\n\nLiquid Glass version\n\n\nUpstream release: https://github.com/estrogencat/EeveeIPA/releases/tag/7.0.0-LG-2026-10-18-13-04-00"
+          "date": "2026-12-01T15:38:41Z",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.1-2026-12-01-15-33-27/EeveeSpotify-9.2.2-ESR-7.5.1.ipa",
+          "size": 133326143,
+          "sha256": "0c47b7c0baa0a0da2084f16060055879886e19acaed5e3ef6feb8b87ed5370f9",
+          "localizedDescription": "EeveeSpotify 7.5.1-2026-12-01-15-33-27\n\n# this might not be the latest changelog for the tweak version!\n\n* this only grabs from releases/latest as there is no changelog in actions. to check if it is newer than the release, go to commits in the original repo @ [GitHub](https://github.com/jaydenjcpy/EeveeSpotifyReincarnated) :P\n---\n### original changelog:\n\n\n\nUpstream release: https://github.com/estrogencat/EeveeIPA/releases/tag/7.5.1-2026-12-01-15-33-27"
         }
       ]
     }
   ],
   "news": [
     {
-      "identifier": "eeveespotify-release-416456075-asset-653513890",
-      "title": "EeveeSpotify 7.0.0-LG-2026-10-18-13-04-00",
-      "caption": "Upstream release available. App 9.1.90 (build 919002269). If already installed with this version, a tweak-only update may require manual installation; see release notes.",
-      "date": "2026-10-18T13:07:09Z",
-      "url": "https://github.com/estrogencat/EeveeIPA/releases/tag/7.0.0-LG-2026-10-18-13-04-00",
-      "appID": "com.spotify.client",
+      "identifier": "ytkace-release-472693222-asset-847278884",
+      "title": "YTKACE v1.2.1",
+      "caption": "Upstream release available. App 21.49.5 (build 21.49.5). If already installed with this version, a tweak-only update may require manual installation; see release notes.",
+      "date": "2026-12-07T17:57:10Z",
+      "url": "https://github.com/itzzace/ytkace/releases/tag/v1.2.1",
+      "appID": "com.google.ios.youtube",
       "notify": true
     },
     {
-      "identifier": "ytkace-release-409928546-asset-631838531",
-      "title": "YTKACE v1.1.3",
-      "caption": "Upstream release available. App 21.41.5 (build 21.41.5). If already installed with this version, a tweak-only update may require manual installation; see release notes.",
-      "date": "2026-10-11T21:19:19Z",
-      "url": "https://github.com/itzzace/ytkace/releases/tag/v1.1.3",
-      "appID": "com.google.ios.youtube",
+      "identifier": "eeveespotify-release-464992911-asset-818051743",
+      "title": "EeveeSpotify 7.5.1-2026-12-01-15-33-27",
+      "caption": "Upstream release available. App 9.2.2 (build 920202587). If already installed with this version, a tweak-only update may require manual installation; see release notes.",
+      "date": "2026-12-01T15:38:41Z",
+      "url": "https://github.com/estrogencat/EeveeIPA/releases/tag/7.5.1-2026-12-01-15-33-27",
+      "appID": "com.spotify.client",
       "notify": true
     }
   ]
