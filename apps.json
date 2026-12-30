@@ -110,16 +110,25 @@
           "version": "9.2.10",
           "buildVersion": "921003040",
           "minOSVersion": "15.0",
-          "date": "2026-12-22T08:05:09Z",
-          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.1-2026-12-22-07-54-27/EeveeSpotify-9.2.10-ESR-7.5.1.ipa",
-          "size": 141282488,
-          "sha256": "ca191371e03b8eb066b3a6fdd38fbfe6f356f565aa3eb41acc2b6601dc755b78",
-          "localizedDescription": "EeveeSpotify 7.5.1-2026-12-22-07-54-27\n\n# this might not be the latest changelog for the tweak version!\n\n* this only grabs from releases/latest as there is no changelog in actions. to check if it is newer than the release, go to commits in the original repo @ [GitHub](https://github.com/jaydenjcpy/EeveeSpotifyReincarnated) :P\n---\n### original changelog:\n\n\n\nUpstream release: https://github.com/estrogencat/EeveeIPA/releases/tag/7.5.1-2026-12-22-07-54-27"
+          "date": "2026-12-30T10:11:49Z",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.6.0-2026-12-30-10-04-02/EeveeSpotify-9.2.10-ESR-7.6.0.ipa",
+          "size": 142234863,
+          "sha256": "0d00a3dc4d3aa6e20dff462daad120582e7f33a1733d9a45046b0fb8666601c7",
+          "localizedDescription": "EeveeSpotify 7.6.0-2026-12-30-10-04-02\n\n# this might not be the latest changelog for the tweak version!\n\n* this only grabs from releases/latest as there is no changelog in actions. to check if it is newer than the release, go to commits in the original repo @ [GitHub](https://github.com/jaydenjcpy/EeveeSpotifyReincarnated) :P\n---\n### original changelog:\n\n\n\nUpstream release: https://github.com/estrogencat/EeveeIPA/releases/tag/7.6.0-2026-12-30-10-04-02"
         }
       ]
     }
   ],
   "news": [
+    {
+      "identifier": "eeveespotify-release-503744135-asset-970907531",
+      "title": "EeveeSpotify 7.6.0-2026-12-30-10-04-02",
+      "caption": "Upstream release available. App 9.2.10 (build 921003040). If already installed with this version, a tweak-only update may require manual installation; see release notes.",
+      "date": "2026-12-30T10:11:49Z",
+      "url": "https://github.com/estrogencat/EeveeIPA/releases/tag/7.6.0-2026-12-30-10-04-02",
+      "appID": "com.spotify.client",
+      "notify": true
+    },
     {
       "identifier": "ytkace-release-500035248-asset-954588113",
       "title": "YTKACE v1.3.2",
@@ -127,15 +136,6 @@
       "date": "2026-12-27T21:40:24Z",
       "url": "https://github.com/itzzace/ytkace/releases/tag/v1.3.2",
       "appID": "com.google.ios.youtube",
-      "notify": true
-    },
-    {
-      "identifier": "eeveespotify-release-492449311-asset-920357324",
-      "title": "EeveeSpotify 7.5.1-2026-12-22-07-54-27",
-      "caption": "Upstream release available. App 9.2.10 (build 921003040). If already installed with this version, a tweak-only update may require manual installation; see release notes.",
-      "date": "2026-12-22T08:05:09Z",
-      "url": "https://github.com/estrogencat/EeveeIPA/releases/tag/7.5.1-2026-12-22-07-54-27",
-      "appID": "com.spotify.client",
       "notify": true
     }
   ]
